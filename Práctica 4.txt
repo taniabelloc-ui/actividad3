@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <style>
+    body {
+      background-color: #0D0E400; /* Color de fondo */
+      color:#FFFFFF; /* Color del texto */
+      font-family: Monospace, sans-serif;
+    }
+</style>
+    <meta charset="utf-8">
+    <title>Psicología</title>
+  </head>
+  <body>
+    <h1> Importancia de la psicología en la vida diaria</h1>
+    <h3>Importancia de expresar los sentimientos</h3>
+    <h6>Importancia de acudir a un psicólogo</h6>
+    <img src="https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.istockphoto.com%2Fes%2Filustraciones%2Fpsicologia&psig=AOvVaw2UMpou_FOSqFh4pQ1AlPoG&ust=1756820130000000&source=images&cd=vfe&opi=89978449&ved=0CBUQjRxqFwoTCNCuv5DXt48DFQAAAAAdAAAAABAE">
+    <img src="https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.istockphoto.com%2Fes%2Filustraciones%2Fpsicologo&psig=AOvVaw2UMpou_FOSqFh4pQ1AlPoG&ust=1756820130000000&source=images&cd=vfe&opi=89978449&ved=0CBUQjRxqFwoTCNCuv5DXt48DFQAAAAAdAAAAABAV">
+    <img src="https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.pngwing.com%2Fes%2Ffree-png-vhydw&psig=AOvVaw2UMpou_FOSqFh4pQ1AlPoG&ust=1756820130000000&source=images&cd=vfe&opi=89978449&ved=0CBUQjRxqFwoTCNCuv5DXt48DFQAAAAAdAAAAABAf">
+  <h2>La salud mental del bienestar</h2>
+  <p>La psicología es la ciencia que estudia la mente, las emociones y la conducta humana. Su propósito principal es comprender cómo las personas piensan, sienten y actúan en diferentes contextos. Esta disciplina no solo se enfoca en los problemas mentales, sino también en potenciar las capacidades, habilidades y la calidad de vida de los individuos.</p>
+  <h4>Ramas de la psicología</h4>
+  <p>Existen diversas ramas de la psicología, cada una con objetivos específicos. Por ejemplo, la psicología clínica busca evaluar y tratar trastornos emocionales, la psicología educativa se centra en los procesos de aprendizaje y enseñanza, mientras que la psicología social estudia cómo influye la sociedad en la conducta de las personas. Todas ellas contribuyen a explicar la complejidad del ser humano desde distintos ángulos.</p>
+  <p>La psicología es también una herramienta esencial en la salud integral, ya que reconoce la importancia de la salud mental como complemento de la salud física. Actualmente, acudir al psicólogo se considera un acto de autocuidado, al mismo nivel que visitar al médico. Gracias a esta especialidad, se promueve el bienestar emocional, la resiliencia y el equilibrio en la vida personal y social.</p>
+ <h5> Contesta el siguiente formulario</h5>
+  <label for="saludmental">¿Qué entiendes por salud mental?</label>
+<input type="text" id="saludmental" name="saludmental"><br><br>
+<label for="area">¿Qué área de la psicología te interesa más?</label>
+<input type="text" id="area" name="area"><br><br>
+<label for="terapia">¿Piensas que la terapia psicológica ayuda a mejorar la vida?</label>
+<input type="text" id="terapia" name="terapia"><br><br>
+<label for="emociones">¿Qué tan importante crees que es expresar las emociones?</label>
+<input type="text" id="emociones" name="emociones"><br><br>
+</body>
+</html>
